@@ -1,0 +1,11 @@
+{
+  "display_name": "开场鸡",
+  "loading_order": 10,
+  "requires": [],
+  "optional": [],
+  "js": "index.js",
+  "css": "style.css",
+  "author": "Neohero521 / ChatGPT",
+  "version": "1.0.9",
+  "homePage": "https://docs.sillytavern.app/for-contributors/writing-extensions/"
+}
